@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="XSSDoc.Client/XSSDoc.Client.csproj" />
+  <Project Path="XSSDoc/XSSDoc.csproj" />
+</Solution>
